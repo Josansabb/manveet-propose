@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Propose Day Manveet ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ff5fa2, #ffc1d9);
+      color: white;
+      text-align: center;
+      padding: 40px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.18);
+      border-radius: 25px;
+      padding: 40px;
+      max-width: 650px;
+      margin: auto;
+      box-shadow: 0 0 40px rgba(0,0,0,0.2);
+    }
+    h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-size: 28px;
+      margin-top: 25px;
+    }
+    p {
+      font-size: 20px;
+      line-height: 1.7;
+    }
+    .heart {
+      font-size: 70px;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+      100% { transform: scale(1); }
+    }
+    .name {
+      color: #ffe6f0;
+      font-weight: bold;
+    }
+    button {
+      background: white;
+      color: #ff4d94;
+      border: none;
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-size: 18px;
+      cursor: pointer;
+      margin-top: 25px;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #ffe6f0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="heart">💖</div>
+    <h1>Happy Propose Day, <span class="name">Manveet</span></h1>
+
+    <p>
+      From the moment you came into my life, everything changed for the better.<br>
+      On this Propose Day, I just want to say…  
+      <br><br>
+      <strong>I choose you. Today, tomorrow, always ❤️</strong>
+    </p>
+
+    <h2>Will you be mine forever? 💍</h2>
+
+    <p style="margin-top:30px;">— Yours always,<br><strong>Gursimran Singh</strong></p>
+
+    <button onclick="alert('Manveet, I love you ❤️ — Gursimran')">Click Me 💗</button>
+  </div>
+
+</body>
+</html>
